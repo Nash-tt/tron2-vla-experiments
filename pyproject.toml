@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tron2-vla-experiments"
+version = "0.1.0"
+description = "TRON2 pi0.5 inference, diagnostics, replay and transport benchmarks"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "Pillow>=10", "websocket-client>=1.8"]
+
+[project.optional-dependencies]
+replay = ["av", "pyarrow"]
+
+[tool.setuptools.packages.find]
+include = ["tron2_vla*"]
